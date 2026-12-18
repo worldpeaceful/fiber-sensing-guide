@@ -1,7 +1,6 @@
 'use strict';
 const modeMemory = new Map();
-let animationFrame = 0, lastDraw = 0, labVisible = true, lastDrawingWidth = 0, labScenePending = false;
-let labRetryFocusMode = null;
+let animationFrame = 0, lastDraw = 0, labVisible = true;
 const modeOrder = EXPERIMENT_GROUPS.flatMap(group => group.modes.map(([id]) => id));
 const modeNames = Object.fromEntries(EXPERIMENT_GROUPS.flatMap(group => group.modes));
 const positionedModes = ['echo', 'dts', 'dvs', 'das'];
@@ -57,13 +56,12 @@ function rememberMode() {
 }
 function selectMode(mode, options = {}) {
   if (!Object.hasOwn(MODES, mode)) return;
-  if(mode!==state.mode)labRetryFocusMode=null;
   if (!options.initial) rememberMode();
   const saved = options.reset ? null : modeMemory.get(mode);
   state.mode = mode;
   state.position = saved?.position ?? (options.position ?? 600);
   state.strength = saved?.strength ?? MODES[mode].default;
-  state.time = saved?.time ?? 1.2;
+  state.time = saved?.time ?? (mode === 'echo' ? (state.paused ? 1.4+state.position*.0036 : 0) : 1.2);
   state.reference = saved?.reference ? {...saved.reference} : null;
   const m = MODES[mode], content = LAB_CONTENT[mode], positioned = positionedModes.includes(mode);
   document.querySelectorAll('[data-mode]').forEach(button => {
@@ -85,11 +83,9 @@ function selectMode(mode, options = {}) {
     $('strength-min').textContent = (m.min ?? 0) + (m.unit || '');
     $('strength-max').textContent = m.max + (m.unit || '');
   }
-  $('animation-tools').hidden = m.animated === false;
-  $('static-note').hidden = m.animated !== false;
   $('lab-progress').textContent = `${modeOrder.indexOf(mode) + 1} / ${modeOrder.length} · ${modeNames[mode]}`;
   $('lab-picker-current').textContent = modeNames[mode];
-  $('lab-presets').innerHTML = content.presets.map(([label, value], index) => `<button type="button" data-preset="${index}" aria-pressed="false">${esc(label)}</button>`).join('');
+  $('lab-presets').innerHTML = content.presets.map(([label, value], index) => `<button type="button" data-preset="${index}" aria-pressed="false" title="${esc(label)}">${esc(label.split(' · ')[mode==='echo'?1:0] || label)}</button>`).join('');
   $('lab-steps').innerHTML = content.steps.map(([title, copy], index) => `<li><span aria-hidden="true">${index + 1}</span><strong>${esc(title)}</strong><p>${esc(copy)}</p></li>`).join('');
   $('challenge-question').textContent = content.question;
   $('challenge-answer').textContent = content.takeaway;
@@ -118,6 +114,7 @@ function labObservation() {
 function parameterSummary(position, strength) {
   if (state.mode === 'echo') return position + ' m';
   const m = MODES[state.mode];
+  if (state.mode === 'fbg') return '伸缩示意 '+strength;
   return (positionedModes.includes(state.mode) ? position + ' m · ' : '') + strength + (m.unit || '');
 }
 function updateControls() {
@@ -127,7 +124,7 @@ function updateControls() {
   $('position-value').textContent = state.position + ' m';
   $('strength-value').textContent = (state.strength > 0 && (m.min ?? 0) < 0 ? '+' : '') + state.strength + (m.unit ? ' ' + m.unit : '');
   $('position').setAttribute('aria-valuetext', state.position + ' 米');
-  $('strength').setAttribute('aria-valuetext', state.strength + ' ' + (m.unit || 'pH'));
+  $('strength').setAttribute('aria-valuetext', state.strength + ' ' + (state.mode==='fbg' ? '示意值' : m.unit || 'pH'));
   const result = labResult(state.mode, state.position, state.strength);
   $('result-label').textContent = result[0]; $('result-value').innerHTML = esc(result[1]) + ` <small>${esc(result[2])}</small>`; $('result-copy').textContent = result[3];
   $('stage-reading').textContent = result[0] + '：' + result[1] + ' ' + result[2];
@@ -166,33 +163,15 @@ function setLabParameter(name, value) {
     $('control-error').hidden = false; return false;
   }
   state[name] = LabMath.snap(Number(value), min, max, step);
+  if (state.mode === 'echo') state.time = state.paused ? 1.4+state.position*.0036 : 0;
   clearControlError(); updateControls(); draw(); return true;
 }
 function draw() {
-  const loader=window.LabSceneLoader,stage=$('lab-stage'),status=$('lab-scene-status');
-  if(loader&&window.SVGSVGElement&&!window.LabAnatomyScenes?.[state.mode]){
-    labScenePending=true;
-    window.LabAnatomy?.clear($('lab-apparatus'));window.LabLearning?.clearScene();
-    const failed=loader.status(state.mode)==='error';
-    stage.classList.add('anatomy-pending');stage.setAttribute('aria-busy',String(!failed));
-    status.hidden=false;$('lab-scene-message').textContent=failed?'装置暂时未能加载，参数和记录已保留。':'正在准备'+modeNames[state.mode]+'装置…';
-    $('retry-lab-scene').hidden=!failed;
-    if(!failed)loader.load(state.mode);
-    dirty=false;return;
-  }
-  labScenePending=false;
-  if(status){status.hidden=true;stage.classList.remove('anatomy-pending');stage.setAttribute('aria-busy','false');}
-  const width = $('lab-svg').clientWidth < 580 ? 360 : 760;
-  lastDrawingWidth = width;
-  if (typeof window.LabAnatomy !== 'undefined' && window.LabAnatomy.render({mode:state.mode,position:state.position,strength:state.strength,time:state.time,reference:state.reference,width,host:$('lab-apparatus'),scene:$('scene'),svg:$('lab-svg'),paused:state.paused,still:typeof reducedMotion!=='undefined' && reducedMotion.matches})) {window.LabLearning?.syncScene(state.mode,$('lab-apparatus'),$('lab-svg'));dirty=false;return;}
-  if (typeof window.LabAnatomy !== 'undefined') window.LabAnatomy.clear($('lab-apparatus'));
-  $('lab-svg').setAttribute('viewBox', `0 0 ${width} ${width === 360 ? 480 : 420}`);
-  $('scene').innerHTML = drawExperiment(width);
-  window.LabLearning?.clearScene();
+  window.OpticsLab.draw(state);
   dirty = false;
 }
 function animationCanRun() {
-  return !state.paused && MODES[state.mode].animated !== false && !document.hidden && labVisible && !labScenePending && !(typeof reducedMotion!=='undefined' && reducedMotion.matches);
+  return !state.paused && (MODES[state.mode].animated !== false || state.mode === 'chemical') && !document.hidden && labVisible;
 }
 function wakeAnimation() {
   if (!animationFrame && animationCanRun()) {lastFrame = 0; animationFrame = requestAnimationFrame(animate);}
@@ -202,16 +181,10 @@ function animate(timestamp) {
   if (!animationCanRun()) {lastFrame = 0; return;}
   const dt = lastFrame ? Math.min((timestamp - lastFrame) / 1000, .1) : 0;
   lastFrame = timestamp; state.time += dt * state.speed;
-  if (timestamp - lastDraw >= 50) {draw(); lastDraw = timestamp;}
+  if (timestamp - lastDraw >= 33) {draw(); lastDraw = timestamp;}
   animationFrame = requestAnimationFrame(animate);
 }
 function initLabControls() {
-  window.LabSceneLoader?.subscribe(mode=>{if(mode===state.mode){
-    const returnFocus=labRetryFocusMode===mode&&(document.activeElement===document.body||document.activeElement===$('retry-lab-scene'));
-    draw();if(returnFocus)(window.LabSceneLoader.status(mode)==='ready'?$('inspect-buttons').querySelector('button'):$('retry-lab-scene'))?.focus({preventScroll:true});
-    labRetryFocusMode=null;wakeAnimation();
-  }});
-  $('retry-lab-scene')?.addEventListener('click',()=>{labRetryFocusMode=state.mode;window.LabSceneLoader?.load(state.mode,{retry:true});draw();});
   for (const name of ['position', 'strength']) {
     $(name).addEventListener('input', event => setLabParameter(name, event.target.value));
     $(name + '-number').addEventListener('change', event => setLabParameter(name, event.target.value));
@@ -229,16 +202,15 @@ function initLabControls() {
   $('clear-comparison').addEventListener('click', () => {state.reference = null; $('compare-button').focus({preventScroll:true}); updateControls(); draw();});
   $('reset-button').addEventListener('click', () => selectMode(state.mode, {reset: true, position: 600}));
   $('play-button').addEventListener('click', () => {state.paused = !state.paused; updateControls(); draw(); wakeAnimation();});
-  $('step-button').addEventListener('click', () => {state.paused = true; state.time += .35; updateControls(); draw();});
-  $('animation-speed').addEventListener('change', event => {state.speed = Number(event.target.value); lastFrame = 0; saveLabSession();});
+  $('step-button').addEventListener('click', () => {state.paused = true; state.time += state.mode==='echo' ? (1.4 + state.position*.0036)/12 : .35; updateControls(); draw();});
+  $('animation-speed').addEventListener('change', event => {state.speed = Number(event.target.value); lastFrame = 0; saveLabSession(); draw();});
   for (const [id, delta] of [['previous-experiment', -1], ['next-experiment', 1]]) {
     $(id).addEventListener('click', () => selectMode(modeOrder[(modeOrder.indexOf(state.mode) + delta + modeOrder.length) % modeOrder.length]));
   }
   $('lab-related').addEventListener('click', event => {const button = event.target.closest('[data-term]'); if (button) openTerm(button.dataset.term, button);});
-  const resizing = new ResizeObserver(() => {
-    const width = $('lab-svg').clientWidth < 580 ? 360 : 760;
-    if (width !== lastDrawingWidth) draw();
-  }); resizing.observe($('lab-stage'));
+  const resizing = new ResizeObserver(draw);
+  resizing.observe($('apparatus'));
+  resizing.observe($('chart'));
   const visibility = new IntersectionObserver(entries => {labVisible = entries[entries.length-1].isIntersecting; if (labVisible) wakeAnimation();}, {rootMargin:'80px'}); visibility.observe($('lab-stage'));
   document.addEventListener('visibilitychange', () => {lastFrame = 0; wakeAnimation();});
   window.addEventListener('pagehide', saveLabSession);

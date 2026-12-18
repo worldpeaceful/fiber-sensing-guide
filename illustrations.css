@@ -28,6 +28,24 @@ html[data-theme="dark"] {
 .hero-illustration svg { display:block; width:100%; height:auto; aspect-ratio:4/3; color:var(--ill-ink); font-family:"Microsoft YaHei","PingFang SC",sans-serif; }
 .hero-illustration figcaption { margin:0; padding:16px 22px 20px; border-top:1px solid var(--line); color:var(--muted); font-size:.78rem; line-height:1.9; background:var(--surface); }
 .card-illustration { display:block; width:100%; color:var(--ill-ink); background:var(--ill-surface); border:1px solid var(--line); border-radius:14px; }
+.field-guide .card-illustration {overflow:hidden;padding:0}
+.field-guide .card-illustration img {display:block; width:100%; height:auto; aspect-ratio:360/196; max-height:none}
+.field-guide .mechanism-detail {
+  --sheet:var(--surface); --plot:#da630c; --ghost:#73849e; --grid:#dce4ee;
+  --curve-a:#2061ca; --curve-b:#8c41bd;
+}
+[data-theme=dark] .field-guide .mechanism-detail {
+  --plot:#ffae52; --ghost:#a1b0c8; --grid:#314766; --curve-a:#68caff; --curve-b:#dfabff;
+}
+.field-guide .mechanism-detail .mechanism-state-switch {display:grid;grid-template-columns:1fr 1fr; gap:9px; margin:0 0 12px}
+.field-guide .mechanism-state-switch button {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 8px; padding:9px 12px; font-size:14px; color:var(--ink); background:var(--sheet); border:1px solid var(--line); border-radius:9px; line-height:1.45; min-height:44px}
+.field-guide .mechanism-state-switch button[aria-pressed=true] {color:var(--blue);border-color:var(--blue);box-shadow:inset 0 -2px var(--blue)}
+.field-guide .mechanism-state-switch button span {font-size:12px}
+.optic-example {width:100%;min-width:0}
+@media(max-width:720px){
+ .field-guide .mechanism-state-switch button {flex-flow:column;align-items:flex-start;font-size:13px;padding:8px}
+ .field-guide #dialog-content .function-diagram.detail-illustration {margin-inline:-9px;padding:10px}
+}
 .card-illustration svg { display:block; width:100%; height:auto; font-family:"Microsoft YaHei","PingFang SC",sans-serif; }
 /* 旧暗色规则不能抹掉每张图的语义配色。 */
 html[data-theme="dark"] .card-illustration { background:var(--ill-surface); color:var(--ill-ink); }

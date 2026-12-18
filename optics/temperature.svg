@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">两路拉曼回波的相对强度比随温度变化</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#80c3ec"/><stop offset=".11" stop-color="#357fa9"/><stop offset=".17" stop-color="#a6e0ff"/>
+      <stop offset=".29" stop-color="#225282"/><stop offset=".6" stop-color="#112d50"/><stop offset=".85" stop-color="#2d648b"/><stop offset=".94" stop-color="#6db9ea"/><stop offset="1" stop-color="#28486b"/>
+    </linearGradient>
+    <linearGradient id="ice"><stop stop-color="#36acde"/><stop offset=".5" stop-color="#c3ffff"/><stop offset="1" stop-color="#46b1e6"/></linearGradient>
+    <radialGradient id="hot"><stop stop-color="#ffb358"/><stop offset="1" stop-color="#ff7d28" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="360" height="196" fill="url(#field)"/><rect width="360" height="196" fill="url(#dots)"/>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#f0f8ff">
+    <path d="M180 17V180" stroke="#6787ad" opacity=".4"/>
+    <g transform="translate(90 0)">
+      <text y="26" font-size="16" font-weight="600">20 °C</text>
+      <rect x="-75" y="45" width="150" height="26" rx="3" fill="url(#glass)"/>
+      
+      <g stroke="#b4d3eb" stroke-width="6" stroke-linecap="round"><path d="M-19 44h38m-38 28h38"/></g>
+      <text x="-55" y="107" fill="#e7beff">紫</text><rect x="-38" y="97" width="70" height="9" rx="4.5" fill="#dcb3ff"/>
+      <text x="-55" y="133" fill="#ffce84">橙</text><rect x="-38" y="123" width="70" height="9" rx="4.5" fill="#ffbf72"/>
+      <text y="172" font-size="16">比值 <tspan font-weight="700">1.00 ×</tspan></text>
+    </g>
+    <g transform="translate(270 0)">
+      <text y="26" font-size="16" font-weight="600">80 °C</text>
+      <rect x="-75" y="45" width="150" height="26" rx="3" fill="url(#glass)"/>
+      <ellipse cy="58" rx="53" ry="32" fill="url(#hot)"/>
+      <g stroke="#ffb762" stroke-width="6" stroke-linecap="round"><path d="M-19 44h38m-38 28h38"/></g>
+      <text x="-55" y="107" fill="#e7beff">紫</text><rect x="-38" y="97" width="100.8" height="9" rx="4.5" fill="#dcb3ff"/>
+      <text x="-55" y="133" fill="#ffce84">橙</text><rect x="-38" y="123" width="70" height="9" rx="4.5" fill="#ffbf72"/>
+      <text y="172" font-size="16">比值 <tspan font-weight="700">1.44 ×</tspan></text>
+    </g>
+
+  </g>
+</svg>

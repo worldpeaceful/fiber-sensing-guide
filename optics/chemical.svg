@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">同一示例探针放入不同酸碱度的溶液，pH 5 时荧光弱，pH 9 时荧光强。</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="ice"><stop stop-color="#36acde"/><stop offset=".5" stop-color="#c3ffff"/><stop offset="1" stop-color="#46b1e6"/></linearGradient>
+    <linearGradient id="steel"><stop stop-color="#254360"/><stop offset=".16" stop-color="#748fab"/><stop offset=".26" stop-color="#dceffe"/><stop offset=".45" stop-color="#8faecc"/><stop offset=".88" stop-color="#425d7b"/><stop offset="1" stop-color="#142c4c"/></linearGradient>
+    <radialGradient id="green"><stop stop-color="#effffc"/><stop offset=".22" stop-color="#83ffba" stop-opacity=".88"/><stop offset="1" stop-color="#29ff98" stop-opacity="0"/></radialGradient>
+    <linearGradient id="liquid" x2=".3" y2="1"><stop stop-color="#74edf4" stop-opacity=".47"/><stop offset=".12" stop-color="#29d1e6" stop-opacity=".24"/><stop offset="1" stop-color="#205ab4" stop-opacity=".4"/></linearGradient>
+  </defs>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#field)"/>
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#dots)"/>
+    <path d="M180 17V179" stroke="#6284a6" stroke-width="1" fill="none" opacity=".58"/>
+    <g transform="translate(90 0)">
+    <text x="0" y="25" fill="#f0f8ff" font-size="17" font-weight="600">pH 5</text>
+    <path d="M-53 83H53V139Q53 150 42 150H-42Q-53 150-53 139Z" fill="url(#liquid)"/>
+    <ellipse cx="0" cy="83" rx="53" ry="6" fill="#68e2e6" opacity=".46"/>
+    <path d="M-60 64H-53V139Q-53 150-42 150H42Q53 150 53 139V64H60" stroke="#b0d9ef" stroke-width="2.5" fill="none"/>
+    <path d="M-46 73V135Q-46 143-38 143M45 101V133" stroke="#b2ddf7" stroke-width="1.6" fill="none" opacity=".67"/>
+    <path d="M-53 106h14m-14 14h9m-9 14h14" stroke="#c0d8f0" stroke-width="1.4" fill="none"/>
+    <rect x="-10" y="35" width="20" height="32" rx="3" fill="url(#steel)"/>
+    <rect x="-6" y="64" width="12" height="48" rx="3" fill="url(#ice)"/>
+    <rect x="-7" y="108" width="14" height="13" rx="6" fill="#3c9e8b"/>
+    <ellipse cx="0" cy="116" rx="13" ry="11.049999999999999" fill="url(#green)" opacity=".35"/>
+    <text x="0" y="178" fill="#c0d8f0" font-size="15" font-weight="500">探针荧光弱</text>
+    </g>
+    <g transform="translate(270 0)">
+    <text x="0" y="25" fill="#f0f8ff" font-size="17" font-weight="600">pH 9</text>
+    <path d="M-53 83H53V139Q53 150 42 150H-42Q-53 150-53 139Z" fill="url(#liquid)"/>
+    <ellipse cx="0" cy="83" rx="53" ry="6" fill="#68e2e6" opacity=".46"/>
+    <path d="M-60 64H-53V139Q-53 150-42 150H42Q53 150 53 139V64H60" stroke="#b0d9ef" stroke-width="2.5" fill="none"/>
+    <path d="M-46 73V135Q-46 143-38 143M45 101V133" stroke="#b2ddf7" stroke-width="1.6" fill="none" opacity=".67"/>
+    <path d="M-53 106h14m-14 14h9m-9 14h14" stroke="#c0d8f0" stroke-width="1.4" fill="none"/>
+    <rect x="-10" y="35" width="20" height="32" rx="3" fill="url(#steel)"/>
+    <rect x="-6" y="64" width="12" height="48" rx="3" fill="url(#ice)"/>
+    <rect x="-7" y="108" width="14" height="13" rx="6" fill="#74ffcf"/>
+    <ellipse cx="0" cy="116" rx="47" ry="39.949999999999996" fill="url(#green)"/>
+    <path d="M6.94 99.48L10.21 92.18" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M16.47 110.79L24.22 108.81" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M13.53 125.29L19.9 130.13" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M0.35 132L0.52 139.99" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M-13.09 125.84L-19.26 130.94" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M-16.63 111.48L-24.46 109.83" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M-7.58 99.79L-11.15 92.63" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <text x="0" y="178" fill="#74ffcf" font-size="15" font-weight="500">探针荧光强</text>
+    </g>
+  </g>
+</svg>

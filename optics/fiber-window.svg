@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 510" width="840" height="510" role="img" aria-labelledby="title">
+  <title id="title">光纤光栅剖面，蓝色入射光从左向右传播，光栅将一小段波长的光反射回去</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#93e8ff" stop-opacity=".8"/><stop offset=".022" stop-color="#2095f4" stop-opacity=".4"/>
+      <stop offset=".08" stop-color="#5abbff" stop-opacity=".7"/><stop offset=".14" stop-color="#d6f6ff" stop-opacity=".83"/>
+      <stop offset=".19" stop-color="#3b9be5" stop-opacity=".5"/><stop offset=".29" stop-color="#135494" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#0a3760" stop-opacity=".17"/><stop offset=".73" stop-color="#27659d" stop-opacity=".43"/>
+      <stop offset=".86" stop-color="#0e294d" stop-opacity=".55"/><stop offset=".93" stop-color="#488bc1" stop-opacity=".58"/>
+      <stop offset=".984" stop-color="#307cb4" stop-opacity=".47"/><stop offset="1" stop-color="#b0edff" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" x2=".6" y1="0" y2="1">
+      <stop stop-color="white"/><stop offset=".32" stop-color="#65deff"/><stop offset=".55" stop-color="#0d4374"/>
+      <stop offset=".9" stop-color="#d3f8ff"/><stop offset="1" stop-color="#3183be"/>
+    </linearGradient>
+    <linearGradient id="start"><stop stop-color="#88edff" stop-opacity="0"/><stop offset=".3" stop-color="#acf6ff"/><stop offset="1" stop-color="#80faff"/></linearGradient>
+    <linearGradient id="reflected"><stop stop-color="#ff9b39" stop-opacity="0"/><stop offset=".22" stop-color="#ffd992"/><stop offset="1" stop-color="#ffb562"/></linearGradient>
+    <linearGradient id="end"><stop offset=".84" stop-color="#071930" stop-opacity="0"/><stop offset="1" stop-color="#071930" stop-opacity="1"/></linearGradient>
+    <linearGradient id="disc"><stop stop-color="#8defff"/><stop offset=".16" stop-color="#4fbfff" stop-opacity=".7"/><stop offset=".68" stop-color="#6ddfff" stop-opacity=".09"/><stop offset=".95" stop-color="#89edff" stop-opacity=".6"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="titanium" x2="0" y2="1">
+      <stop stop-color="#75b1d8"/><stop offset=".08" stop-color="#c9f1ff"/><stop offset=".16" stop-color="#3a638e"/><stop offset=".28" stop-color="#092847"/><stop offset=".45" stop-color="#427da9"/><stop offset=".65" stop-color="#1b385b"/><stop offset=".88" stop-color="#061327"/><stop offset=".96" stop-color="#48698e"/><stop offset="1" stop-color="#a4d1f0"/>
+    </linearGradient>
+    <radialGradient id="flare"><stop stop-color="#e2feff"/><stop offset=".13" stop-color="#75eaff" stop-opacity=".95"/><stop offset="1" stop-color="#19b0ff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-35%" width="170%" y="-400%" height="900%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="soft" x="-20%" width="140%" y="-80%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+    <g id="zone">
+      <ellipse rx="19" ry="51" fill="url(#disc)" stroke="#adf3ff" stroke-width="1.2"/>
+      <path d="M0-51A19 51 0 0 0 0 51" fill="none" stroke="#c8f8ff" stroke-width="2.4"/>
+      <ellipse rx="13" ry="46" fill="none" stroke="#63cfff" opacity=".5"/>
+    </g>
+    <path id="sine" d="M-206 18q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0q10-25 20 0t20 0"/>
+    <g id="jacket"><ellipse rx="46" ry="112" fill="#07172b" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M0-112h21a46 112 0 0 1 0 224H0a46 112 0 0 0 0-224" fill="url(#titanium)" stroke="#83c1e8" stroke-width=".9"/>
+    </g>
+  </defs>
+  <g transform="translate(197 302) rotate(-15)">
+    <use href="#jacket" x="511"/><use href="#jacket" x="541"/><use href="#jacket" x="571"/>
+    <path d="M592-112H760V112H592a46 112 0 0 0 0-224" fill="url(#titanium)"/>
+    <path d="M0-101H511a42 101 0 0 1 0 202H0Z" fill="url(#wall)" stroke="url(#rim)" stroke-width="2"/>
+    <ellipse rx="42" ry="101" fill="#163962" fill-opacity=".64" stroke="url(#rim)" stroke-width="4"/>
+    <ellipse rx="37" ry="94" fill="url(#wall)" stroke="#acf6ff" stroke-width=".9" opacity=".85"/>
+    <path d="M-40-53H516V53H-40Z" fill="url(#wall)" opacity=".83"/>
+    <ellipse cx="-40" rx="21" ry="53" fill="#174576" stroke="url(#rim)" stroke-width="3"/>
+    <ellipse cx="-40" rx="15" ry="46" fill="#072b4b" stroke="#669dce" stroke-width="1.3"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M-174-13H520" stroke="#1ad4ff" stroke-width="20" filter="url(#soft)" opacity=".28"/>
+      <path d="M-192-13H530" stroke="url(#start)" stroke-width="6"/>
+      <path d="M-148-13H534" stroke="#efffff" stroke-width="2.3"/>
+      <path d="M-124-23l16 10-16 10m174-20 16 10-16 10m390-20 16 10-16 10" stroke="#cef9ff" stroke-width="4" stroke-linejoin="round"/>
+      <use href="#sine" stroke="#ff8126" stroke-width="16" opacity=".65" filter="url(#glow)"/>
+      <use href="#sine" stroke="url(#reflected)" stroke-width="5"/>
+      <use href="#sine" stroke="url(#reflected)" stroke-width="1.8"/>
+      <path d="M-114 9l-16 9 16 10" stroke="#fff2bc" stroke-width="4"/>
+    </g>
+    <ellipse cx="292" rx="235" ry="83" fill="url(#flare)" opacity=".28"/>
+    <g>
+      <use href="#zone" x="124"/><use href="#zone" x="156"/><use href="#zone" x="188"/><use href="#zone" x="220"/><use href="#zone" x="252"/><use href="#zone" x="284"/><use href="#zone" x="316"/><use href="#zone" x="348"/><use href="#zone" x="380"/><use href="#zone" x="412"/>
+    </g>
+    <g stroke="#bcf3ff" stroke-linecap="round" opacity=".65"><path d="M30-73H505" stroke-width="2.3"/><path d="M34-68H488M42 73H507M-28 49H508" stroke-width=".9"/></g>
+    <ellipse cx="-46" cy="-13" rx="66" ry="20" fill="url(#flare)" opacity=".9"/>
+    <ellipse cx="155" cy="-12" rx="77" ry="12" fill="url(#flare)"/>
+    <g opacity=".73" fill="#bdeaff"><circle cx="54" cy="-78" r="1.55"/><circle cx="133" cy="-35" r="0.82"/><circle cx="212" cy="8" r="0.82"/><circle cx="291" cy="51" r="0.82"/><circle cx="370" cy="-61" r="0.82"/><circle cx="449" cy="-18" r="0.82"/><circle cx="75" cy="25" r="1.55"/><circle cx="154" cy="68" r="0.82"/><circle cx="233" cy="-44" r="0.82"/><circle cx="312" cy="-1" r="0.82"/><circle cx="391" cy="42" r="0.82"/><circle cx="470" cy="-70" r="0.82"/><circle cx="96" cy="-27" r="1.55"/><circle cx="175" cy="16" r="0.82"/><circle cx="254" cy="59" r="0.82"/><circle cx="333" cy="-53" r="0.82"/><circle cx="412" cy="-10" r="0.82"/><circle cx="491" cy="33" r="0.82"/><circle cx="117" cy="76" r="1.55"/><circle cx="196" cy="-36" r="0.82"/><circle cx="275" cy="7" r="0.82"/><circle cx="354" cy="50" r="0.82"/><circle cx="433" cy="-62" r="0.82"/><circle cx="59" cy="-19" r="0.82"/><circle cx="138" cy="24" r="1.55"/><circle cx="217" cy="67" r="0.82"/><circle cx="296" cy="-45" r="0.82"/><circle cx="375" cy="-2" r="0.82"/><circle cx="454" cy="41" r="0.82"/><circle cx="80" cy="-71" r="0.82"/><circle cx="159" cy="-28" r="1.55"/><circle cx="238" cy="15" r="0.82"/><circle cx="317" cy="58" r="0.82"/><circle cx="396" cy="-54" r="0.82"/><circle cx="475" cy="-11" r="0.82"/><circle cx="101" cy="32" r="0.82"/><circle cx="180" cy="75" r="1.55"/><circle cx="259" cy="-37" r="0.82"/><circle cx="338" cy="6" r="0.82"/><circle cx="417" cy="49" r="0.82"/><circle cx="496" cy="-63" r="0.82"/><circle cx="122" cy="-20" r="0.82"/><circle cx="201" cy="23" r="1.55"/><circle cx="280" cy="66" r="0.82"/><circle cx="359" cy="-46" r="0.82"/><circle cx="438" cy="-3" r="0.82"/><circle cx="64" cy="40" r="0.82"/><circle cx="143" cy="-72" r="0.82"/><circle cx="222" cy="-29" r="1.55"/><circle cx="301" cy="14" r="0.82"/><circle cx="380" cy="57" r="0.82"/><circle cx="459" cy="-55" r="0.82"/></g>
+  </g>
+  <g font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="550">
+    <g fill="none" stroke="#a6e3ff" stroke-width="1.5"><path d="M85 318v-133h65M412 208V72h-83M602 275v85h72" />
+      <path d="M95 349v92h65" stroke="#ffc67e"/>
+    </g>
+    <g fill="#c8f7ff"><circle cx="85" cy="318" r="4"/><circle cx="412" cy="208" r="4"/><circle cx="602" cy="275" r="4"/></g>
+    <text x="82" y="170" fill="#8beaff">入射光</text>
+    <text x="304" y="56" fill="#cef7ff">纤芯光栅</text>
+    <text x="611" y="395" fill="#cef7ff">包层</text>
+    <circle cx="95" cy="349" r="4" fill="#ffd891"/>
+    <text x="91" y="476" fill="#ffcd87">反射光</text>
+  </g>
+</svg>

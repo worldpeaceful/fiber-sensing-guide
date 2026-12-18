@@ -9,9 +9,9 @@
   const action = document.getElementById('scene-action');
   const status = document.getElementById('scene-announcement');
   const scenes = {
-    temperature: {mode:'dts', symbol:'°C', label:'温度'},
-    strain: {mode:'fbg', symbol:'↔', label:'伸缩'},
-    vibration: {mode:'das', symbol:'∿', label:'振动'}
+    temperature: {mode:'dts', file:'hotspot', label:'温度'},
+    strain: {mode:'fbg', file:'grating', label:'伸缩'},
+    vibration: {mode:'das', file:'vibration', label:'振动'}
   };
   if (!question || typeof FUNCTIONS === 'undefined') return;
   function selectScene(id, announce) {
@@ -20,7 +20,8 @@
     if (!scene || !content) return;
     question.textContent = content.question;
     description.textContent = content.one;
-    symbol.textContent = scene.symbol;
+    symbol.src = 'optics/' + scene.file + '.svg';
+    symbol.alt = FUNCTION_ILLUSTRATIONS[id][1];
     action.textContent = '动手观察' + scene.label;
     link.setAttribute('href', 'lab.html?mode=' + scene.mode);
     if (announce) status.textContent = '已选择' + scene.label + '。' + content.question + content.one;

@@ -1,0 +1,169 @@
+.field-guide .optics-main {
+  width:min(1152px,94%); max-width:none; padding:0; margin:0 auto;
+  font:15px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif;
+}
+.field-guide[data-page=lab] .topbar {height:68px}
+.optic-lab {
+  --pad:26px; --sheet:var(--surface); --plot:#da630c; --ghost:#73849e; --grid:#dce4ee;
+  --curve-a:#2061ca; --curve-b:#8c41bd; --signal:#b44b05; font-variant-numeric:tabular-nums;
+}
+[data-theme=dark] .optic-lab {
+  --plot:#ffae52; --ghost:#a1b0c8; --grid:#314766; --curve-a:#68caff; --curve-b:#dfabff; --signal:#ffbb77;
+}
+.optic-lab :is(button,select,input[type=number]) {
+  color:var(--ink); border:1px solid var(--line); border-radius:9px; background:var(--sheet); font:inherit;
+  font-size:14px; line-height:1.35; min-height:38px; padding:6px 13px; cursor:pointer;
+}
+.optic-lab :is(button,select):hover {border-color:var(--blue); color:var(--blue)}
+.optic-lab button:is([aria-selected=true],[data-preset][aria-pressed=true],[data-inspect][aria-pressed=true]) {color:var(--blue); background:var(--soft); border-color:var(--blue); font-weight:600}
+.optic-lab :is(summary,select,input[type=range]) {cursor:pointer}
+#lab-panel {outline-offset:6px}
+.op-switcher,.op-heading,.op-toolbar,#animation-tools,.op-head,.op-metric,.op-actions,#lab-presets,#slider-controls,.optic-lab .lab-control,.optic-lab .control-inputs,.op-finding,.inspect-toolbar,#inspect-buttons,.op-reading,.inspect-explanation>div,.comparison-heading {
+  display:flex; align-items:center; gap:9px;
+}
+.op-switcher {padding:14px 0;border-bottom:1px solid var(--line)}
+.op-switcher>button {font:22px/1 "Segoe UI",sans-serif;min-width:38px;padding:0}
+#lab-picker {flex:1;min-width:0}
+#lab-picker summary {display:none}
+#lab-tabs {display:flex;justify-content:space-evenly;gap:5px}
+#lab-tabs .experiment-group {display:contents}
+#lab-tabs .experiment-group>span {display:none}
+#lab-tabs button {margin:0; border-color:transparent; background:none; padding:6px 10px; color:var(--muted);font-size:14px; white-space:nowrap}
+#lab-tabs button:is(:hover,[aria-selected=true]) {background:var(--soft);color:var(--blue)}
+#lab-tabs button[aria-selected=true] {box-shadow:inset 0 -2px 0 var(--blue); border-radius:7px 7px 0 0}
+.op-heading {margin:21px 0 17px; justify-content:space-between;align-items:flex-end;gap:14px}
+#lab-title {margin:0; font-size:clamp(24px,2.3vw,33px);color:var(--ink); line-height:1.33; font-weight:700;letter-spacing:-.04em}
+#stage-hint {margin:6px 0 0; color:var(--muted); font-size:15px}
+.op-toolbar {flex:none}
+#animation-speed {padding-inline:8px}
+.optical-bench {border-radius:19px; overflow:hidden; background:var(--surface); box-shadow:0 7px 28px rgba(24,50,93,.055),0 0 0 1px var(--line)}
+#lab-stage[data-experiment=dvs] #chart {height:212px}
+.op-head {padding:14px var(--pad) 1px;line-height:1.45;gap:8px 16px;flex-wrap:wrap}
+#plot-title {font-size:18px;color:var(--ink);margin:0;font-weight:650;letter-spacing:0}
+#plot-legend {color:var(--muted);font-size:13px}
+#plot-legend:empty {display:none}
+.op-metric {margin-left:auto;color:var(--muted);font-size:14px;align-items:baseline;white-space:nowrap}
+.op-metric strong {font-size:24px; font-weight:650; color:var(--signal); line-height:1.25; letter-spacing:-.02em}
+.op-metric small {font-size:13px;font-weight:500}
+.op-actions,.op-inputs,.op-finding,#lab-comparison,#apparatus-inspector {border-top:1px solid var(--line);padding:12px var(--pad)}
+.op-actions,#slider-controls,.inspect-explanation>div,.comparison-heading {justify-content:space-between}
+#slider-controls {gap:20px}
+.optic-lab .lab-control {margin:0;flex:1;min-width:0}
+.optic-lab .lab-control label {font:inherit;font-size:14px;color:var(--muted);white-space:nowrap}
+.optic-lab .lab-control output,.optic-lab .control-scale {display:none}
+.optic-lab .control-inputs {flex:1; min-width:0}
+.optic-lab input[type=range] {accent-color:var(--blue);flex:1;min-width:36px;width:auto;min-height:36px;margin:0}
+.optic-lab input[type=number] {width:78px;min-height:34px;padding:5px 7px;cursor:text;text-align:center}
+#position-control .control-inputs::after {content:'m'}
+#lab-stage[data-experiment=dts] #strength-control .control-inputs::after {content:'°C'}
+#lab-stage:not([data-experiment=dts],[data-experiment=fbg],[data-experiment=chemical]) #strength-control .control-inputs::after {content:'%'}
+#control-error {font-size:14px;color:var(--signal);margin:6px 0}
+.op-finding {font-size:15px;align-items:flex-start; background:var(--soft);color:var(--ink);gap:12px}
+.op-finding span {font-size:23px; line-height:1; font-weight:700;color:var(--blue)}
+.op-finding p,.optic-lab #lab-comparison p,.optic-lab #inspect-copy {margin:0;line-height:1.75}
+#lab-comparison {color:var(--ink); font-size:14px}
+.comparison-grid {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.comparison-grid>div {display:flex;gap:8px 14px;align-items:baseline;flex-wrap:wrap;color:var(--muted)}
+#comparison-insight {padding:12px 14px;border-left:3px solid var(--blue); background:var(--soft)}
+#comparison-note {color:var(--muted);padding:9px 0 0}
+.inspect-toolbar {color:var(--muted);font-size:14px;flex-wrap:wrap;gap:9px 16px}
+#inspect-buttons {flex-wrap:wrap}
+#inspect-buttons button,.op-reading,#inspect-close {font-size:13px; color:var(--muted)}
+#inspect-buttons button {padding:5px 10px; min-height:33px}
+#inspect-explanation {margin-top:10px;font-size:14px}
+.op-reading {padding:15px 0; flex-wrap:wrap;gap:8px 16px}
+.op-reading details {margin-left:auto}
+.op-reading details[open] {width:100%}
+.op-reading summary,.op-steps summary {color:var(--ink); font-weight:600}
+#lab-learning {padding:17px 0; border-block:1px solid var(--line)}
+#lab-steps {display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:20px;list-style:none}
+#lab-steps li>span {margin-right:8px;color:var(--blue)}
+#lab-steps p,#lab-learning details>p,.op-reading details p {margin:5px 0 8px;color:var(--muted);font-size:14px}
+#lab-learning details,.optic-lab .lab-note,#lab-related {padding:8px 0;font-size:14px}
+#lab-related {display:flex; flex-wrap:wrap;align-items:center;gap:10px}
+#lab-related a {color:var(--blue)}
+#lab-learning .learning-title,.op-accessible {position:absolute; height:1px;width:1px;clip-path:inset(50%);overflow:hidden}
+.optic-lab .lab-note {font-size:12px;color:var(--muted)}
+.optic-lab .op-switcher>button {font-size:23px;line-height:1;padding:0}
+#lab-stage>.op-toolbar {padding:8px var(--pad); border-top:1px solid var(--line);justify-content:space-between}
+@media(max-width:1199px){
+  #lab-picker summary {display:flex;align-items:center;gap:12px;min-height:38px;color:var(--muted);font-size:14px;padding-inline:10px}
+  #lab-picker summary::after {content:'展开 ▾';margin-left:auto;font-size:12px}
+  #lab-picker[open] summary::after {content:'收起 ▴'}
+  #lab-picker-current {color:var(--blue)}
+  #lab-tabs {display:grid;grid-template-columns:repeat(5,1fr);padding:9px 0}
+  .op-switcher {align-items:flex-start}
+}
+@media(min-width:801px) and (max-height:810px) {
+  .field-guide[data-page=lab] .topbar {height:60px}
+  .op-switcher {padding-block:8px}
+  .op-heading {margin:13px 0}
+  #lab-title {font-size:27px}
+  #stage-hint {margin-top:3px;font-size:14px}
+  .op-actions,.op-inputs,.op-finding,#apparatus-inspector {padding-block:8px}
+  .op-head {padding-top:9px}
+  #apparatus {height:222px}
+  #chart {height:128px}
+}
+@media(max-width:800px) {
+  .field-guide[data-page=lab] .topbar {height:auto}
+  #lab-tabs {grid-template-columns:repeat(3,1fr)}
+  #slider-controls {gap:4px;flex-direction:column;align-items:stretch}
+  .op-heading {flex-direction:column;align-items:stretch;gap:10px;margin-block:14px}
+  .op-toolbar {justify-content:space-between}
+  #reset-button {margin-left:auto}
+  .op-switcher {padding-block:9px}
+  .optic-lab {--pad:16px}
+  #lab-steps {grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:600px) {
+  .field-guide .optics-main {width:calc(100% - 24px)}
+  .optic-lab {--pad:12px}
+  .optical-bench {border-radius:14px}
+  #lab-tabs {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .op-heading {margin-block:12px;gap:7px}
+  #lab-title {font-size:clamp(19px,5.4vw,24px)}
+  #stage-hint {font-size:13px;margin-top:3px}
+  .optic-lab :is(button,select) {font-size:13px;padding:6px 9px}
+  #lab-tabs button {font-size:13px;padding:5px 2px}
+  .op-head {padding-top:11px;gap:3px 6px}
+  #plot-title {font-size:15px}
+  #plot-legend {font-size:12px;order:3}
+  .op-metric,.op-metric small {font-size:12px;gap:5px}
+  .op-metric strong {font-size:19px}
+  .op-actions {flex-wrap:wrap;gap:6px}
+  #lab-presets {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex:1}
+  #lab-presets button {font-size:12px;padding:5px 2px;white-space:normal}
+  .op-actions,.op-inputs,.op-finding,#apparatus-inspector {padding-block:9px}
+  .op-finding,.optic-lab .lab-control label {font-size:13px}
+  .optic-lab input[type=number] {width:62px}
+  #inspect-buttons {gap:6px}
+  #inspect-buttons button {font-size:12px}
+  .inspect-toolbar {gap:5px}
+  .op-reading {font-size:12px}
+  #lab-stage[data-experiment=dvs] #chart {height:186px}
+}
+@media(max-width:680px) {
+  .field-guide[data-page=lab] .topbar {padding:7px 13px 0;gap:4px}
+  .field-guide[data-page=lab] .topbar .topnav a {min-height:34px;padding-block:5px}
+  .field-guide[data-page=lab] .topbar .brand small {display:none}
+  .field-guide[data-page=lab] .topbar .brand-icon {width:30px;height:30px; font-size:26px}
+}
+@media(max-width:360px) {
+  .field-guide .optics-main {width:calc(100% - 16px)}
+  .field-guide[data-page=lab] .topbar .topnav a {min-height:31px}
+  .op-switcher {padding-block:5px}
+  .optic-lab {--pad:9px}
+  #lab-title {font-size:18px}
+  #stage-hint {font-size:12px}
+  #apparatus {height:206px}
+  #chart {height:124px}
+  .op-heading {margin-block:8px}
+  .op-head {padding-top:6px}
+  #lab-stage[data-experiment=dvs] #chart {height:164px}
+  #plot-title {font-size:13px}
+  #plot-legend {font-size:11px}
+  .op-metric strong {font-size:17px}
+  #lab-stage .op-toolbar {gap:4px}
+  .op-toolbar #animation-tools {gap:4px}
+}

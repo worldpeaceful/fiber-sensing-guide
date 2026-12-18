@@ -23,7 +23,7 @@ function renderDirectory(){
  if($('function-filter'))$('function-filter').innerHTML='<option value="all">全部功能</option>'+FUNCTIONS.map(f=>`<option value="${f.id}">${esc(f.title)}</option>`).join('');
  if($('lab-tabs'))$('lab-tabs').innerHTML=EXPERIMENT_GROUPS.map(g=>`<div class="experiment-group" role="presentation"><span aria-hidden="true">${esc(g.name)}</span>${g.modes.map(([id,name])=>`<button role="tab" aria-selected="false" tabindex="-1" data-mode="${id}" id="tab-${id}" aria-controls="lab-panel">${esc(name)}</button>`).join('')}</div>`).join('');
 }
-const PAGE_FILES={intro:'index.html',guide:'guide.html',methods:'methods.html',lab:'lab.html',terms:'terms.html',questions:'questions.html'};
+const PAGE_FILES={intro:'index.html',guide:'guide.html',methods:'methods.html',lab:'lab.html',applications:'applications.html',instruments:'instruments.html',terms:'terms.html',questions:'questions.html'};
 function visitPage(url,options={}){if(typeof window.navigateFiberPage==='function')window.navigateFiberPage(url,options);else if(options.replace)window.location.replace(url);else window.location.assign(url);}
 const pageId=document.body.dataset.page||document.querySelector('main>section')?.id||'intro';
 const hasLab=!!$('lab'),hasTerms=!!$('term-grid');

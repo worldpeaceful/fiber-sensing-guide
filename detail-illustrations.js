@@ -4,14 +4,14 @@ const DETAIL_MECHANISM_TOPICS={function:{temperature:'dts',strain:'fbg',pressure
 const DETAIL_MECHANISM_HEADINGS={
  fbg:['夹具拉开后，哪里发生了变化？','对照夹具、光栅条纹和反射峰。温度保持不变。'],
  pressure:['从膜片到光学腔，看受压前后','固定光纤端面，比较膜片下凹后留出的光学间隙。'],
- dts:['同一位置升温，两路回波怎样变化？','热台位置不变，对照局部温度与两路回波的相对比例。'],
- das:['振动怎样留下相位波形？','用相位读出仪作例子：比较同一时刻的零扰动与有扰动状态。'],
+ dts:['同一位置升温，两路回波怎样变化？','左右移动温控夹，上下调节温度。比较紫色和橙色回波的相对强度。'],
+ das:['振动怎样留下相位波形？','上下拖动手柄，观察振幅变化。左右拖动可以选择观察段。'],
  shape:['弯曲方向反过来，两侧纤芯怎样伸缩？','对照同一夹具的向下与向上弯曲，观察两侧纤芯的相对应变。'],
  fog:['转动方向反过来，相位差也反过来','同一光纤环内两束光反向传播；下方示意相位关系与正负响应。'],
  chemical:['同一个探头，换一种酸碱环境','敏感尖端接触样品，比较 pH 5 与 pH 9 的理想荧光响应。'],
  current:['电流反向，偏振方向怎样改变？','以磁光电流传感为例，比较导体、环形敏感光路和偏振读出。'],
- dvs:['怎样从瑞利回波里找到局部扰动？','选择强度比较的一种读出示例；在同一时刻对照参考与扰动后的回波。'],
- brillouin:['加热同一段光纤，比较布里渊频率谱','热台仅展示受控温度的试件；频率谱为定性示意，伸缩保持不变。'],
+ dvs:['怎样从瑞利回波里找到局部扰动？','左右移动激振头，上下调强度。对照同一时刻的参考回波与当前回波。'],
+ brillouin:['加热同一段光纤，比较布里渊频率谱','温控夹仅展示受控温度的试件；频率谱为定性示意，伸缩保持不变。'],
  interference:['腔长变化，为什么会影响干涉？','以膜片光学腔为例：两处反射面产生的光重新相遇，比较其相位关系。']
 };
 const detailAssetJobs=new Map();
@@ -43,9 +43,9 @@ function mountDetailIllustration(content){
  }
  const begin=()=>{
   setDetailIllustrationState(slot,'loading');
-  slot.querySelector('[data-mechanism-status]').textContent='正在准备装置的前后对照…';
+  slot.querySelector('[data-mechanism-status]').textContent='正在准备光路与曲线对照…';
   slot.querySelector('[data-mechanism-retry]').hidden=true;
-  return loadDetailAsset('detail-mechanisms.js?v=5').then(()=>{if(slot.isConnected&&slot.closest('dialog')?.open)return window.DetailMechanisms.mount(slot);}).catch(()=>{
+  return loadDetailAsset('detail-mechanisms.js?v=6').then(()=>{if(slot.isConnected&&slot.closest('dialog')?.open)return window.DetailMechanisms.mount(slot);}).catch(()=>{
   if(!slot.isConnected||!slot.closest('dialog')?.open)return;
   setDetailIllustrationState(slot,'error');
   slot.querySelector('[data-mechanism-status]').textContent='装置对照图暂时未载入，仍可查看简图与三步解释。';
@@ -78,7 +78,7 @@ function renderDetailIllustration(kind,record){
  const isMethod=kind==='method';
  const base=isMethod?methodIllustration(record.id):functionIllustration(record.id);
  const topic=DETAIL_MECHANISM_TOPICS[kind]?.[record.id],heading=DETAIL_MECHANISM_HEADINGS[topic];
- const illustration=topic?`<div class="mechanism-detail" data-mechanism-detail="${topic}" data-ready="false" aria-busy="true"><h3 class="mechanism-title" tabindex="-1">${heading[0]}</h3><p class="mechanism-intro">${heading[1]}</p><div class="mechanism-placeholder" data-mechanism-loading aria-hidden="true"><div class="mechanism-placeholder-devices"><span></span><span></span></div><div class="mechanism-placeholder-response"></div></div><div data-mechanism-content hidden></div><div data-mechanism-fallback hidden>${base}</div><div class="mechanism-status" role="status"><span data-mechanism-status>正在准备装置的前后对照…</span><button type="button" data-mechanism-retry hidden>重新加载对照图</button></div></div>`:base;
+ const illustration=topic?`<div class="mechanism-detail" data-mechanism-detail="${topic}" data-ready="false" aria-busy="true"><h3 class="mechanism-title" tabindex="-1">${heading[0]}</h3><p class="mechanism-intro">${heading[1]}</p><div class="mechanism-placeholder" data-mechanism-loading aria-hidden="true"><div class="mechanism-placeholder-devices"><span></span><span></span></div><div class="mechanism-placeholder-response"></div></div><div data-mechanism-content hidden></div><div data-mechanism-fallback hidden>${base}</div><div class="mechanism-status" role="status"><span data-mechanism-status>正在准备光路与曲线对照…</span><button type="button" data-mechanism-retry hidden>重新加载对照图</button></div></div>`:base;
  const caption=DETAIL_ILLUSTRATION_CAPTIONS[kind]?.[record.id]||'具体光路、敏感结构与读出方式随技术方案而变化。';
  return `<figure class="function-diagram detail-illustration${isMethod?' method-diagram':''}" role="group" aria-label="${esc(record.title+'原理示意与测量过程')}" data-illustration-kind="${isMethod?'method':'function'}" data-illustration-id="${esc(record.id)}">${illustration}<ol class="detail-process" aria-label="测量过程">${record.diagram.map((label,i)=>`<li><span class="detail-step-number" aria-hidden="true">${i+1}</span><span class="detail-step-copy">${esc(label)}</span></li>`).join('')}</ol><figcaption>原理示意 · ${esc(caption)}</figcaption></figure>`;
 }

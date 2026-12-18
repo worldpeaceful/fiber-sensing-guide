@@ -1,7 +1,7 @@
 'use strict';
 // 独立 HTML 页面保留浏览器的刷新、历史和链接语义。
 (() => {
-  const files = ['index.html', 'guide.html', 'methods.html', 'lab.html', 'terms.html', 'questions.html'];
+  const files = ['index.html', 'guide.html', 'methods.html', 'lab.html', 'applications.html', 'instruments.html', 'terms.html', 'questions.html'];
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const root = document.documentElement;
   const key = 'fiber-field-guide.transition.v1';

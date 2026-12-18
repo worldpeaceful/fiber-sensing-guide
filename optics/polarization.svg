@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">磁光效应示意。线偏振光经过沿光路加有磁场的材料，偏振方向相对入射方向发生旋转。</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#80c3ec"/><stop offset=".11" stop-color="#357fa9"/><stop offset=".17" stop-color="#a6e0ff"/><stop offset=".29" stop-color="#225282"/><stop offset=".6" stop-color="#112d50"/><stop offset=".85" stop-color="#2d648b"/><stop offset=".94" stop-color="#6db9ea"/><stop offset="1" stop-color="#28486b"/></linearGradient>
+    <linearGradient id="copper"><stop stop-color="#75381b"/><stop offset=".2" stop-color="#ff9846"/><stop offset=".34" stop-color="#ffdfab"/><stop offset=".6" stop-color="#ee8336"/><stop offset="1" stop-color="#86360e"/></linearGradient>
+  </defs>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#field)"/>
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#dots)"/>
+    <text x="180" y="26" fill="#f0f8ff" font-size="15" font-weight="600">沿光路施加磁场</text>
+    <path d="M136 43L224 43M219.08 39.56L224 43L219.08 46.44" stroke="#ffca81" stroke-width="2" fill="none"/>
+    <rect x="65" y="88" width="230" height="22" rx="4" fill="url(#glass)"/>
+    <rect x="135" y="76" width="90" height="46" rx="8" fill="url(#glass)" stroke="#82caff" stroke-width="1.2"/>
+    <path d="M79 99H281" stroke="#89f4ff" stroke-width="7" fill="none" opacity=".15"/>
+    <path d="M79 99H281" stroke="#89f4ff" stroke-width="2" fill="none"/>
+    <path d="M161 99L201 99M196.08 95.56L201 99L196.08 102.44" stroke="#f0f8ff" stroke-width="2" fill="none"/>
+    <rect x="141" y="73" width="7" height="52" rx="3" fill="url(#copper)"/>
+    <rect x="212" y="73" width="7" height="52" rx="3" fill="url(#copper)"/>
+    <g transform="translate(58 99)">
+    <ellipse cx="0" cy="0" rx="42" ry="42" fill="#0b213b"/>
+    <ellipse cx="0" cy="0" rx="41" ry="41" fill="none" stroke="#53799d" stroke-width="4"/>
+    <path d="M37 0L32 0" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M35.74 9.58L33.32 8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M32.04 18.5L29.88 17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M26.16 26.16L22.63 22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M18.5 32.04L17.25 29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M9.58 35.74L8.93 33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0 37L0 32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-9.58 35.74L-8.93 33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-18.5 32.04L-17.25 29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-26.16 26.16L-22.63 22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-32.04 18.5L-29.88 17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-35.74 9.58L-33.32 8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-37 0L-32 0" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-35.74 -9.58L-33.32 -8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-32.04 -18.5L-29.88 -17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-26.16 -26.16L-22.63 -22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-18.5 -32.04L-17.25 -29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-9.58 -35.74L-8.93 -33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0 -37L0 -32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M9.58 -35.74L8.93 -33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M18.5 -32.04L17.25 -29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M26.16 -26.16L22.63 -22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M32.04 -18.5L29.88 -17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M35.74 -9.58L33.32 -8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0-32V32M-32 0H32" stroke="#6284a6" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+    <g transform="rotate(0)">
+    <path d="M0-30V30" stroke="#89f4ff" stroke-width="7.7" fill="none" opacity=".15"/>
+    <path d="M0-30V30" stroke="#89f4ff" stroke-width="2.7" fill="none"/>
+    <path d="M0 0L0 -30M-4.01 -24.26L0 -30L4.01 -24.26" stroke="#89f4ff" stroke-width="2" fill="none"/>
+    <path d="M0 0L0 30M4.01 24.26L0 30L-4.01 24.26" stroke="#89f4ff" stroke-width="2" fill="none"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="3" ry="3" fill="#f0f8ff"/>
+    </g>
+    <g transform="translate(302 99)">
+    <ellipse cx="0" cy="0" rx="42" ry="42" fill="#0b213b"/>
+    <ellipse cx="0" cy="0" rx="41" ry="41" fill="none" stroke="#53799d" stroke-width="4"/>
+    <path d="M37 0L32 0" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M35.74 9.58L33.32 8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M32.04 18.5L29.88 17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M26.16 26.16L22.63 22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M18.5 32.04L17.25 29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M9.58 35.74L8.93 33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0 37L0 32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-9.58 35.74L-8.93 33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-18.5 32.04L-17.25 29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-26.16 26.16L-22.63 22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-32.04 18.5L-29.88 17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-35.74 9.58L-33.32 8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-37 0L-32 0" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-35.74 -9.58L-33.32 -8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-32.04 -18.5L-29.88 -17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-26.16 -26.16L-22.63 -22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-18.5 -32.04L-17.25 -29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M-9.58 -35.74L-8.93 -33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0 -37L0 -32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M9.58 -35.74L8.93 -33.32" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M18.5 -32.04L17.25 -29.88" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M26.16 -26.16L22.63 -22.63" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M32.04 -18.5L29.88 -17.25" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M35.74 -9.58L33.32 -8.93" stroke="#9acaf6" stroke-width="1" fill="none"/>
+    <path d="M0-32V32M-32 0H32" stroke="#6284a6" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+    <path d="M0-23A23 23 0 0 1 16.26-16.26l-1-6m1 6-6 1" stroke="#ffca81" stroke-width="1.7" fill="none"/>
+    <g transform="rotate(45)">
+    <path d="M0-30V30" stroke="#ffca81" stroke-width="7.7" fill="none" opacity=".15"/>
+    <path d="M0-30V30" stroke="#ffca81" stroke-width="2.7" fill="none"/>
+    <path d="M0 0L0 -30M-4.01 -24.26L0 -30L4.01 -24.26" stroke="#ffca81" stroke-width="2" fill="none"/>
+    <path d="M0 0L0 30M4.01 24.26L0 30L-4.01 24.26" stroke="#ffca81" stroke-width="2" fill="none"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="3" ry="3" fill="#f0f8ff"/>
+    </g>
+    <text x="58" y="169" fill="#89f4ff" font-size="15" font-weight="500">入射偏振</text>
+    <text x="180" y="154" fill="#c0d8f0" font-size="14" font-weight="500">磁光材料</text>
+    <text x="302" y="169" fill="#ffca81" font-size="15" font-weight="500">偏振旋转</text>
+  </g>
+</svg>

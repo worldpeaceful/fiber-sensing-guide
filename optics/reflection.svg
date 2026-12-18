@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">多种波长的光进入光栅。一小段波长被选择性反射，其余波长主要透射。</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#80c3ec"/><stop offset=".11" stop-color="#357fa9"/><stop offset=".17" stop-color="#a6e0ff"/><stop offset=".29" stop-color="#225282"/><stop offset=".6" stop-color="#112d50"/><stop offset=".85" stop-color="#2d648b"/><stop offset=".94" stop-color="#6db9ea"/><stop offset="1" stop-color="#28486b"/></linearGradient>
+    <linearGradient id="ice"><stop stop-color="#36acde"/><stop offset=".5" stop-color="#c3ffff"/><stop offset="1" stop-color="#46b1e6"/></linearGradient>
+    <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#ffbf63" stop-opacity=".52"/><stop offset="1" stop-color="#ff9639" stop-opacity=".03"/></linearGradient>
+  </defs>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#field)"/>
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#dots)"/>
+    <text x="61" y="25" fill="#f0f8ff" font-size="15" font-weight="500">入射光</text>
+    <text x="180" y="25" fill="#89f4ff" font-size="15" font-weight="500">光纤光栅</text>
+    <text x="299" y="25" fill="#f0f8ff" font-size="15" font-weight="500">透射光</text>
+    <rect x="14" y="33.5" width="332" height="61" rx="4" fill="url(#glass)"/>
+    <path d="M22 49H337" stroke="#89f4ff" stroke-width="6.7" fill="none" opacity=".15"/>
+    <path d="M22 49H337" stroke="#89f4ff" stroke-width="1.7" fill="none"/>
+    <path d="M22 70H180" stroke="#ffca81" stroke-width="7.1" fill="none" opacity=".15"/>
+    <path d="M22 70H180" stroke="#ffca81" stroke-width="2.1" fill="none"/>
+    <path d="M22 59H337" stroke="#dfb6ff" stroke-width="6.7" fill="none" opacity=".15"/>
+    <path d="M22 59H337" stroke="#dfb6ff" stroke-width="1.7" fill="none"/>
+    <ellipse cx="140" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="150" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="160" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="170" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="180" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="190" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="200" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="210" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <ellipse cx="220" cy="64" rx="2.5" ry="24" fill="url(#ice)"/>
+    <path d="M45 49L64 49M59.9 46.14L64 49L59.9 51.86" stroke="#89f4ff" stroke-width="1.7" fill="none"/>
+    <path d="M45 59L64 59M59.9 56.14L64 59L59.9 61.86" stroke="#dfb6ff" stroke-width="1.7" fill="none"/>
+    <path d="M45 70L64 70M59.9 67.14L64 70L59.9 72.86" stroke="#ffca81" stroke-width="1.7" fill="none"/>
+    <path d="M270 49L289 49M284.9 46.14L289 49L284.9 51.86" stroke="#89f4ff" stroke-width="1.7" fill="none"/>
+    <path d="M270 59L289 59M284.9 56.14L289 59L284.9 61.86" stroke="#dfb6ff" stroke-width="1.7" fill="none"/>
+    <path d="M180 70Q176 82 144 82H25" stroke="#ffca81" stroke-width="2.2" fill="none"/>
+    <path d="M88 82L25 82M29.92 85.44L25 82L29.92 78.56" stroke="#ffca81" stroke-width="2.2" fill="none"/>
+    <text x="70" y="117" fill="#ffca81" font-size="14" font-weight="500">反射光</text>
+    <path d="M24 156H336" stroke="#6284a6" stroke-width="1" fill="none"/>
+    <path d="M24 149L27.12 149L30.24 149L33.36 149L36.48 149L39.6 149L42.72 149L45.84 149L48.96 149L52.08 149L55.2 149L58.32 149L61.44 149L64.56 149L67.68 149L70.8 149L73.92 149L77.04 149L80.16 149L83.28 149L86.4 149L89.52 149L92.64 149L95.76 149L98.88 149L102 149L105.12 149L108.24 149L111.36 149L114.48 149L117.6 148.99L120.72 148.98L123.84 148.97L126.96 148.93L130.08 148.87L133.2 148.77L136.32 148.58L139.44 148.27L142.56 147.77L145.68 147.02L148.8 145.91L151.92 144.35L155.04 142.24L158.16 139.52L161.28 136.18L164.4 132.26L167.52 127.91L170.64 123.35L173.76 118.9L176.88 114.91L180 111.75L183.12 109.7L186.24 109L189.36 109.7L192.48 111.75L195.6 114.91L198.72 118.9L201.84 123.35L204.96 127.91L208.08 132.26L211.2 136.18L214.32 139.52L217.44 142.24L220.56 144.35L223.68 145.91L226.8 147.02L229.92 147.77L233.04 148.27L236.16 148.58L239.28 148.77L242.4 148.87L245.52 148.93L248.64 148.97L251.76 148.98L254.88 148.99L258 149L261.12 149L264.24 149L267.36 149L270.48 149L273.6 149L276.72 149L279.84 149L282.96 149L286.08 149L289.2 149L292.32 149L295.44 149L298.56 149L301.68 149L304.8 149L307.92 149L311.04 149L314.16 149L317.28 149L320.4 149L323.52 149L326.64 149L329.76 149L332.88 149L336 149V156H24Z" fill="url(#fill)"/>
+    <path d="M24 149L27.12 149L30.24 149L33.36 149L36.48 149L39.6 149L42.72 149L45.84 149L48.96 149L52.08 149L55.2 149L58.32 149L61.44 149L64.56 149L67.68 149L70.8 149L73.92 149L77.04 149L80.16 149L83.28 149L86.4 149L89.52 149L92.64 149L95.76 149L98.88 149L102 149L105.12 149L108.24 149L111.36 149L114.48 149L117.6 148.99L120.72 148.98L123.84 148.97L126.96 148.93L130.08 148.87L133.2 148.77L136.32 148.58L139.44 148.27L142.56 147.77L145.68 147.02L148.8 145.91L151.92 144.35L155.04 142.24L158.16 139.52L161.28 136.18L164.4 132.26L167.52 127.91L170.64 123.35L173.76 118.9L176.88 114.91L180 111.75L183.12 109.7L186.24 109L189.36 109.7L192.48 111.75L195.6 114.91L198.72 118.9L201.84 123.35L204.96 127.91L208.08 132.26L211.2 136.18L214.32 139.52L217.44 142.24L220.56 144.35L223.68 145.91L226.8 147.02L229.92 147.77L233.04 148.27L236.16 148.58L239.28 148.77L242.4 148.87L245.52 148.93L248.64 148.97L251.76 148.98L254.88 148.99L258 149L261.12 149L264.24 149L267.36 149L270.48 149L273.6 149L276.72 149L279.84 149L282.96 149L286.08 149L289.2 149L292.32 149L295.44 149L298.56 149L301.68 149L304.8 149L307.92 149L311.04 149L314.16 149L317.28 149L320.4 149L323.52 149L326.64 149L329.76 149L332.88 149L336 149" stroke="#ffca81" stroke-width="7.3" fill="none" opacity=".15"/>
+    <path d="M24 149L27.12 149L30.24 149L33.36 149L36.48 149L39.6 149L42.72 149L45.84 149L48.96 149L52.08 149L55.2 149L58.32 149L61.44 149L64.56 149L67.68 149L70.8 149L73.92 149L77.04 149L80.16 149L83.28 149L86.4 149L89.52 149L92.64 149L95.76 149L98.88 149L102 149L105.12 149L108.24 149L111.36 149L114.48 149L117.6 148.99L120.72 148.98L123.84 148.97L126.96 148.93L130.08 148.87L133.2 148.77L136.32 148.58L139.44 148.27L142.56 147.77L145.68 147.02L148.8 145.91L151.92 144.35L155.04 142.24L158.16 139.52L161.28 136.18L164.4 132.26L167.52 127.91L170.64 123.35L173.76 118.9L176.88 114.91L180 111.75L183.12 109.7L186.24 109L189.36 109.7L192.48 111.75L195.6 114.91L198.72 118.9L201.84 123.35L204.96 127.91L208.08 132.26L211.2 136.18L214.32 139.52L217.44 142.24L220.56 144.35L223.68 145.91L226.8 147.02L229.92 147.77L233.04 148.27L236.16 148.58L239.28 148.77L242.4 148.87L245.52 148.93L248.64 148.97L251.76 148.98L254.88 148.99L258 149L261.12 149L264.24 149L267.36 149L270.48 149L273.6 149L276.72 149L279.84 149L282.96 149L286.08 149L289.2 149L292.32 149L295.44 149L298.56 149L301.68 149L304.8 149L307.92 149L311.04 149L314.16 149L317.28 149L320.4 149L323.52 149L326.64 149L329.76 149L332.88 149L336 149" stroke="#ffca81" stroke-width="2.3" fill="none"/>
+    <text x="58" y="180" fill="#c0d8f0" font-size="14" font-weight="500">短波长</text>
+    <text x="186" y="180" fill="#ffca81" font-size="15" font-weight="600">反射峰</text>
+    <text x="302" y="180" fill="#c0d8f0" font-size="14" font-weight="500">长波长</text>
+  </g>
+</svg>

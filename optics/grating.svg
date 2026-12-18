@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">光栅间距改变，反射波长随之移动</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#80c3ec"/><stop offset=".11" stop-color="#357fa9"/><stop offset=".17" stop-color="#a6e0ff"/>
+      <stop offset=".29" stop-color="#225282"/><stop offset=".6" stop-color="#112d50"/><stop offset=".85" stop-color="#2d648b"/><stop offset=".94" stop-color="#6db9ea"/><stop offset="1" stop-color="#28486b"/>
+    </linearGradient>
+    <linearGradient id="ice"><stop stop-color="#36acde"/><stop offset=".5" stop-color="#c3ffff"/><stop offset="1" stop-color="#46b1e6"/></linearGradient>
+    <radialGradient id="hot"><stop stop-color="#ffb358"/><stop offset="1" stop-color="#ff7d28" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="360" height="196" fill="url(#field)"/><rect width="360" height="196" fill="url(#dots)"/>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14" text-anchor="middle" fill="#f0f8ff">
+    <text x="120" y="25" fill="#ffca81">反射波长</text><text x="264" y="25" fill="#86edff">光栅间距</text>
+    <path d="M18 106H342" stroke="#5983a7" opacity=".42"/>
+    <g transform="translate(0 60)">
+      <text x="31" y="5" font-weight="600">压短</text>
+      <rect x="54" y="-18" width="292" height="36" rx="5" fill="url(#glass)"/>
+      <defs><path id="wave1" d="M64 0q4.75-20 9.5 0t9.5 0q4.75-20 9.5 0t9.5 0q4.75-20 9.5 0t9.5 0q4.75-20 9.5 0t9.5 0q4.75-20 9.5 0t9.5 0q4.75-20 9.5 0t9.5 0"/></defs><use href="#wave1" stroke="#ffb34e" stroke-width="6" opacity=".24" fill="none"/>
+      <use href="#wave1" opacity="1" stroke="#ffce84" stroke-width="2" fill="none"/>
+      <path d="M178 0H264" stroke="#ffce84" stroke-width="2" opacity=".8"/>
+      <g fill="url(#ice)" stroke="#91f7ff" stroke-width=".6"><ellipse cx="232" rx="2.6" ry="12"/><ellipse cx="240" rx="2.6" ry="12"/><ellipse cx="248" rx="2.6" ry="12"/><ellipse cx="256" rx="2.6" ry="12"/><ellipse cx="264" rx="2.6" ry="12"/><ellipse cx="272" rx="2.6" ry="12"/><ellipse cx="280" rx="2.6" ry="12"/><ellipse cx="288" rx="2.6" ry="12"/><ellipse cx="296" rx="2.6" ry="12"/></g>
+      <text x="120" y="37" fill="#ffca81">变短</text><text x="264" y="37" fill="#86edff">变密</text>
+    </g>
+    <g transform="translate(0 142)">
+      <text x="31" y="5" font-weight="600">拉长</text>
+      <rect x="54" y="-18" width="292" height="36" rx="5" fill="url(#glass)"/>
+      <defs><path id="wave2" d="M64 0q9.5-20 19 0t19 0q9.5-20 19 0t19 0q9.5-20 19 0t19 0"/></defs><use href="#wave2" stroke="#ffb34e" stroke-width="6" opacity=".24" fill="none"/>
+      <use href="#wave2" opacity="1" stroke="#ffce84" stroke-width="2" fill="none"/>
+      <path d="M178 0H264" stroke="#ffce84" stroke-width="2" opacity=".8"/>
+      <g fill="url(#ice)" stroke="#91f7ff" stroke-width=".6"><ellipse cx="200" rx="2.6" ry="12"/><ellipse cx="216" rx="2.6" ry="12"/><ellipse cx="232" rx="2.6" ry="12"/><ellipse cx="248" rx="2.6" ry="12"/><ellipse cx="264" rx="2.6" ry="12"/><ellipse cx="280" rx="2.6" ry="12"/><ellipse cx="296" rx="2.6" ry="12"/><ellipse cx="312" rx="2.6" ry="12"/><ellipse cx="328" rx="2.6" ry="12"/></g>
+      <text x="120" y="37" fill="#ffca81">变长</text><text x="264" y="37" fill="#86edff">变疏</text>
+    </g>
+
+  </g>
+</svg>

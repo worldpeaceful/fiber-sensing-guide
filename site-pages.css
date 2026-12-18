@@ -196,7 +196,7 @@
   .field-guide .shell-home>.hp-main { width:calc(100% - 64px); }
 }
 @media(max-width:680px) {
-  .field-guide .topbar .topnav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; font-size:12px; }
+  .field-guide .topbar .topnav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; font-size:12px; }
   .field-guide .topnav a { min-height:42px; }
   .field-guide .shell { width:calc(100% - 40px); }
   .field-guide .shell-home>.hp-main { width:calc(100% - 40px); }
@@ -255,4 +255,11 @@
   .field-guide .page-pagination a { padding:14px; }
   .field-guide .page-pagination strong { font-size:13px; }
   .field-guide footer { margin-top:30px; }
+}
+/* 八个入口在手机上固定为两排，同一主题在各页保持相同位置。 */
+@media(min-width:961px) and (max-width:1270px){
+ .field-guide .topbar .topnav {gap:clamp(12px,1.4vw,18px)}
+}
+@media(max-width:680px){
+ .field-guide .topbar .topnav {grid-template-columns:repeat(4,minmax(0,1fr))}
 }

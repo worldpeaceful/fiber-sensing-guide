@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="360" height="196" role="img" aria-labelledby="title">
+  <title id="title">激发光沿纤芯到达接触样品的敏感涂层，部分荧光沿光纤返回，供仪器测量。</title>
+  <defs>
+    <radialGradient id="field" r=".8"><stop stop-color="#1a406a"/><stop offset="1" stop-color="#0a1c35"/></radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".7" fill="#86cbff" opacity=".24"/></pattern>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#80c3ec"/><stop offset=".11" stop-color="#357fa9"/><stop offset=".17" stop-color="#a6e0ff"/><stop offset=".29" stop-color="#225282"/><stop offset=".6" stop-color="#112d50"/><stop offset=".85" stop-color="#2d648b"/><stop offset=".94" stop-color="#6db9ea"/><stop offset="1" stop-color="#28486b"/></linearGradient>
+    <linearGradient id="steel"><stop stop-color="#254360"/><stop offset=".16" stop-color="#748fab"/><stop offset=".26" stop-color="#dceffe"/><stop offset=".45" stop-color="#8faecc"/><stop offset=".88" stop-color="#425d7b"/><stop offset="1" stop-color="#142c4c"/></linearGradient>
+    <radialGradient id="green"><stop stop-color="#effffc"/><stop offset=".22" stop-color="#83ffba" stop-opacity=".88"/><stop offset="1" stop-color="#29ff98" stop-opacity="0"/></radialGradient>
+    <linearGradient id="liquid" x2=".3" y2="1"><stop stop-color="#74edf4" stop-opacity=".47"/><stop offset=".12" stop-color="#29d1e6" stop-opacity=".24"/><stop offset="1" stop-color="#205ab4" stop-opacity=".4"/></linearGradient>
+  </defs>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#field)"/>
+    <rect x="0" y="0" width="360" height="196" rx="0" fill="url(#dots)"/>
+    <text x="72" y="36" fill="#89f4ff" font-size="16" font-weight="600">激发光</text>
+    <path d="M113 31L173 31M168.08 27.56L173 31L168.08 34.44" stroke="#89f4ff" stroke-width="2" fill="none"/>
+    <path d="M244 50H335V146Q335 159 322 159H257Q244 159 244 146Z" fill="url(#liquid)"/>
+    <ellipse cx="289.5" cy="50" rx="45.5" ry="6" fill="#78dfe8" opacity=".55"/>
+    <path d="M238 31H244V146Q244 159 257 159H322Q335 159 335 146V31H341" stroke="#a3cce0" stroke-width="2.5" fill="none"/>
+    <text x="290" y="32" fill="#f0f8ff" font-size="15" font-weight="500">样品</text>
+    <rect x="15" y="67" width="261" height="48" rx="4" fill="url(#glass)"/>
+    <rect x="199" y="61" width="22" height="60" rx="4" fill="url(#steel)"/>
+    <path d="M23 81H280" stroke="#89f4ff" stroke-width="7.3" fill="none" opacity=".15"/>
+    <path d="M23 81H280" stroke="#89f4ff" stroke-width="2.3" fill="none"/>
+    <path d="M88 81L122 81M116.26 76.99L122 81L116.26 85.01" stroke="#89f4ff" stroke-width="2" fill="none"/>
+    <path d="M280 101H23" stroke="#74ffcf" stroke-width="7.3" fill="none" opacity=".15"/>
+    <path d="M280 101H23" stroke="#74ffcf" stroke-width="2.3" fill="none"/>
+    <path d="M122 101L88 101M93.74 105.01L88 101L93.74 96.99" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <rect x="273" y="67" width="11" height="48" rx="5" fill="#4bf3a7"/>
+    <ellipse cx="281" cy="91" rx="40" ry="48" fill="url(#green)"/>
+    <path d="M286.16 72.46L288.79 60.75" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M293.81 76.12L301.27 66.72" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M299.11 82.74L309.91 77.52" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M301 91L313 91" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M299.11 99.26L309.91 104.48" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M293.81 105.88L301.27 115.28" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <path d="M286.16 109.54L288.79 121.25" stroke="#74ffcf" stroke-width="2.1" fill="none"/>
+    <text x="72" y="149" fill="#74ffcf" font-size="16" font-weight="600">返回荧光</text>
+    <path d="M173 144L121 144M125.92 147.44L121 144L125.92 140.56" stroke="#74ffcf" stroke-width="2" fill="none"/>
+    <path d="M278 119V139L232 165" stroke="#c0d8f0" stroke-width="1.4" fill="none"/>
+    <text x="223" y="182" fill="#f0f8ff" font-size="15" font-weight="500">敏感涂层</text>
+  </g>
+</svg>

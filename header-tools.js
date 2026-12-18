@@ -43,6 +43,12 @@ function buildFiberSiteSearchIndex(data = {}) {
     add('互动实验', id, mode.title, experimentNames.get(id) || '', mode.caption || mode.copy, [id,...fiberSearchTextParts(mode), ...fiberSearchTextParts(lesson), ...relatedTerms(lesson.terms), ...related], 'lab.html?mode=' + encodeURIComponent(id), [mode.copy]);
   });
   faq.forEach(item => add('常见问题', item.id, item.title, '', item.text, [item.text], 'questions.html#' + encodeURIComponent(item.id)));
+  const extra=data.explorations ?? (typeof FIBER_EXPLORATIONS!=='undefined'?FIBER_EXPLORATIONS:{});
+  for(const [page,kind,param] of [['applications','实际应用','scene'],['instruments','仪器解剖','device']]){
+    for(const [id,title,summary,keywords] of extra[page]||[]){
+      add(kind,id,title,'',summary,[keywords,summary],page+'.html?'+param+'='+id,[keywords]);
+    }
+  }
   return entries;
 }
 
@@ -54,7 +60,7 @@ function searchFiberSiteContent(index, query) {
     const title = item.normalizedTitle;
     const direct=title.includes(phrase)||(item.type==='术语'&&item.id===phrase);
     const core=(item.normalizedCore||'').includes(phrase);
-    const priority={'测试方法':60,'互动实验':50,'术语':30,'测量功能':20,'常见问题':10}[item.type]||0;
+    const priority={'测试方法':60,'互动实验':50,'术语':30,'测量功能':20,'常见问题':10,'实际应用':40,'仪器解剖':35}[item.type]||0;
     const score = (direct?3000:core?2000:1000) + (item.normalizedName===phrase||(direct&&item.id===phrase)?500:title.startsWith(phrase)?250:0) + priority + words.reduce((sum, word) => sum + (title.includes(word)?40:(item.normalizedCore||'').includes(word)?10:0),0);
     return {...item, score};
   }).sort((a,b) => b.score - a.score);
@@ -123,7 +129,7 @@ function searchFiberSiteContent(index, query) {
     const query = dialogInput.value;
     const normalized = normalizeFiberSearchText(query);
     if (!normalized) {
-      summary.textContent = '输入一个关键词，查找术语、功能、方法、实验和常见问题。';
+      summary.textContent = '输入一个关键词，查找术语、功能、方法、实验、应用、仪器和常见问题。';
       results.innerHTML = '<p class="search-empty">试试“温度”“振动”或“FBG”。多个关键词用空格隔开。</p>';
       return;
     }
