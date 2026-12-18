@@ -161,6 +161,9 @@
 .field-guide footer .footer-brand { color:var(--ink); font-size:14px; font-weight:650; }
 .field-guide footer:not(.hp-footer) .footer-brand::before { content:'∿'; color:var(--blue); font-size:24px; margin-right:8px; vertical-align:middle; }
 .field-guide footer p { color:var(--hp-quiet); font-size:11px; margin-top:6px; }
+.field-guide footer .sponsor-thanks { margin:8px 0 0; color:var(--muted); font-size:13px; }
+.sponsor-thanks a { display:inline-block; line-height:2; color:var(--blue); font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.sponsor-thanks a:hover { color:var(--blue-dark); }
 .field-guide footer .source-links { color:var(--muted); font-size:12px; }
 .field-guide footer .source-links>summary { min-height:40px; }
 .field-guide footer .source-list { gap:10px; max-width:340px; }
